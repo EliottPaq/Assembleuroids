@@ -1,18 +1,18 @@
 # Assembleuroids
 
-## étudiant 
+## Étudiant 
 Eliott PAQUET
 
-## description du projet :
+## Description du projet :
 Création de Asteroids entierrement codé en assembleur
 
-## objectifs : 
-- apprendre de zéro l'assembleur
-- faire le jeu
+## Objectifs : 
+- Apprendre de zéro l'assembleur
+- Faire le jeu
 
-## technlogie :
+## Technlogie :
 - Assembleur
 - IDE (optional)
 
-# Description de l'état de l'art : 
+## Description de l'état de l'art : 
 Existe sûrement déjà
